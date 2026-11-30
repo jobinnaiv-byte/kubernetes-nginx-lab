@@ -93,3 +93,19 @@ Check the Service and endpoints:
 
     kubectl get svc
     kubectl get endpointslices
+
+## Health Checks
+
+- Liveness Probe checks application health.
+- Readiness Probe checks traffic readiness.
+- Liveness check interval: 10 seconds.
+- Readiness check interval: 5 seconds.
+
+## Readiness Failure Simulation
+
+- Created a separate test Pod.
+- Simulated HTTP 404 probe failures.
+- Investigated Kubernetes events and logs.
+- Restored readiness without container restarts.
+- Verified HTTP 200 responses.
+- Removed the test Pod.
