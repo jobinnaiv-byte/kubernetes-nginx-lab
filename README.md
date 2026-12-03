@@ -109,3 +109,13 @@ Check the Service and endpoints:
 - Restored readiness without container restarts.
 - Verified HTTP 200 responses.
 - Removed the test Pod.
+
+## Kubernetes ConfigMap
+
+- Created a ConfigMap with custom HTML content.
+- Mounted ConfigMap using volumes and volumeMounts.
+- Configured a read-only volume.
+- Updated the website without rebuilding the Docker image.
+- Verified automatic configuration updates.
+- Confirmed zero container restarts.
+- Tested website access using NodePort and curl.

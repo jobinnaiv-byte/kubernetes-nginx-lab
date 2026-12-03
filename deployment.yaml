@@ -36,3 +36,11 @@ spec:
               port: 80
             initialDelaySeconds: 5
             periodSeconds: 5
+          volumeMounts:
+            - name: html-volume
+              mountPath: /usr/share/nginx/html
+              readOnly: true
+      volumes:
+        - name: html-volume
+          configMap:
+            name: nginx-html
