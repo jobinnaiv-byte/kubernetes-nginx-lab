@@ -119,3 +119,15 @@ Check the Service and endpoints:
 - Verified automatic configuration updates.
 - Confirmed zero container restarts.
 - Tested website access using NodePort and curl.
+
+## Kubernetes Secrets
+
+- Created an Opaque Secret.
+- Practiced Base64 encoding and decoding.
+- Injected Secrets using secretKeyRef.
+- Mounted Secrets as read-only volumes.
+- Inspected secret file permissions.
+- Verified password presence without exposing values.
+- Compared environment and volume updates.
+- Removed temporary test resources.
+- Kept secret manifests outside the Git repository.
