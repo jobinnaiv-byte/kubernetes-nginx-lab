@@ -131,3 +131,20 @@ Check the Service and endpoints:
 - Compared environment and volume updates.
 - Removed temporary test resources.
 - Kept secret manifests outside the Git repository.
+
+## Kubernetes RBAC
+
+- Created a dedicated ServiceAccount.
+- Defined a namespace-scoped Role using YAML.
+- Assigned permissions using RoleBinding.
+- Applied the principle of least privilege.
+- Verified permissions using kubectl auth can-i.
+- Allowed get, list and watch operations on Pods.
+- Verified that Pod creation and deletion were denied.
+- Verified that get access to Secrets was denied.
+- Tested namespace access boundaries.
+- Inspected ClusterRoles and ClusterRoleBindings.
+- Reviewed the built-in cluster-admin role.
+- Verified permission revocation after deleting RoleBinding.
+- Removed temporary RBAC resources.
+- Verified that all three Nginx Pods were running.
