@@ -148,3 +148,22 @@ Check the Service and endpoints:
 - Verified permission revocation after deleting RoleBinding.
 - Removed temporary RBAC resources.
 - Verified that all three Nginx Pods were running.
+
+## Kubernetes Security Context
+
+- Compared host and container user identities.
+- Created a dedicated BusyBox test Pod.
+- Configured runAsUser and runAsGroup.
+- Enforced non-root execution using runAsNonRoot.
+- Disabled privilege escalation.
+- Verified NoNewPrivs changed from 0 to 1.
+- Configured a read-only root filesystem.
+- Verified that file creation was denied.
+- Dropped all Linux capabilities.
+- Verified that all capability sets were empty.
+- Configured the RuntimeDefault seccomp profile.
+- Verified Seccomp changed from 0 to 2.
+- Confirmed that one seccomp filter was active.
+- Performed comprehensive security checks.
+- Removed the temporary test Pod.
+- Verified that all three Nginx Pods were running.
