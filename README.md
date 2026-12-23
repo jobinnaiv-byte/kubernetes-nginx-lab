@@ -167,3 +167,26 @@ Check the Service and endpoints:
 - Performed comprehensive security checks.
 - Removed the temporary test Pod.
 - Verified that all three Nginx Pods were running.
+
+## Kubernetes Pod Security Standards
+
+- Studied Privileged, Baseline and Restricted security standards.
+- Studied warn, enforce and audit admission modes.
+- Created a dedicated security-lab namespace.
+- Configured the warn=restricted policy.
+- Practiced server-side dry-run validation.
+- Identified four Pod Security violations.
+- Verified that warn mode allowed Pod creation.
+- Configured the enforce=restricted policy.
+- Verified that existing Pods were not automatically removed.
+- Verified that unsafe Pod creation was denied by server-side dry-run.
+- Created a Pod compliant with the Restricted standard.
+- Verified non-root execution and security context settings.
+- Verified empty Linux capability sets.
+- Verified active seccomp filtering.
+- Configured the audit=restricted policy.
+- Inspected API Server audit logging configuration.
+- Audit logging settings were not detected.
+- Removed the temporary namespace and its resources.
+- Preserved local YAML manifests for future practice.
+- Verified that all three Nginx Pods were running.
